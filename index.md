@@ -35,3 +35,11 @@ Roofing guides from One Vision Roofing, a family-owned roofing contractor in Mec
 - [What Does a Roof Warranty Actually Cover?](what-does-a-roof-warranty-actually-cover.html)
 - [Why Are My Shingles Curling or Losing Granules?](why-are-my-shingles-curling-or-losing-granules.html)
 - [Can a Roof Be Replaced in Cold Weather?](can-a-roof-be-replaced-in-cold-weather.html)
+
+## Leaks, weather and quotes
+
+- [Where Do You Put a Tarp on a Leaking Roof?](https://roofingonevision.github.io/where-to-place-a-tarp-on-a-leaking-roof.html)
+- [Water Sitting on a Porch Roof After Rain: Is That a Problem?](https://roofingonevision.github.io/water-sitting-on-porch-roof-after-rain.html)
+- [How Can I Tell if a Roof Pipe Boot Is Cracked?](https://roofingonevision.github.io/how-to-tell-if-a-pipe-boot-is-cracked.html)
+- [It Rained on My New Roof Underlayment Before the Shingles. Is That OK?](https://roofingonevision.github.io/rain-on-roof-underlayment-before-shingles.html)
+- [What Should a Roofing Quote Include in Maryland?](https://roofingonevision.github.io/what-should-a-roofing-quote-include-maryland.html)
