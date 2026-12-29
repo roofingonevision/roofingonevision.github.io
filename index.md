@@ -45,3 +45,7 @@ Roofing guides from One Vision Roofing, a family-owned roofing contractor in Mec
 - [What Should a Roofing Quote Include in Maryland?](https://roofingonevision.github.io/what-should-a-roofing-quote-include-maryland.html)
 - [Will Insurance Pay for a 20 Year Old Roof? A Guide to Reading Roof Coverage](will-insurance-pay-for-a-20-year-old-roof-a-guide-to-reading.html)
 - [How Should a Roofing Crew Repair Nail Pops in Shingles?](how-should-a-roofing-crew-repair-nail-pops-in-shingles.html)
+
+- [How to Find a Roof Leak From the Attic Using a Simple Inspection Checklist](how-to-find-a-roof-leak-from-the-attic-using-a-simple-inspec.html)
+- [How Long Does a Roof Replacement Take in Maryland? A Project Planning Checklist](how-long-does-a-roof-replacement-take-in-maryland-a-project.html)
+- [What Does a Roof Inspection Include? A Checklist for Reviewing the Report](what-does-a-roof-inspection-include-a-checklist-for-reviewin.html)
