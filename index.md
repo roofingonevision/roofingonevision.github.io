@@ -43,3 +43,5 @@ Roofing guides from One Vision Roofing, a family-owned roofing contractor in Mec
 - [How Can I Tell if a Roof Pipe Boot Is Cracked?](https://roofingonevision.github.io/how-to-tell-if-a-pipe-boot-is-cracked.html)
 - [It Rained on My New Roof Underlayment Before the Shingles. Is That OK?](https://roofingonevision.github.io/rain-on-roof-underlayment-before-shingles.html)
 - [What Should a Roofing Quote Include in Maryland?](https://roofingonevision.github.io/what-should-a-roofing-quote-include-maryland.html)
+- [Will Insurance Pay for a 20 Year Old Roof? A Guide to Reading Roof Coverage](will-insurance-pay-for-a-20-year-old-roof-a-guide-to-reading.html)
+- [How Should a Roofing Crew Repair Nail Pops in Shingles?](how-should-a-roofing-crew-repair-nail-pops-in-shingles.html)
