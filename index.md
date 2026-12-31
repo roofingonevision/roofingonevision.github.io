@@ -49,3 +49,6 @@ Roofing guides from One Vision Roofing, a family-owned roofing contractor in Mec
 - [How to Find a Roof Leak From the Attic Using a Simple Inspection Checklist](how-to-find-a-roof-leak-from-the-attic-using-a-simple-inspec.html)
 - [How Long Does a Roof Replacement Take in Maryland? A Project Planning Checklist](how-long-does-a-roof-replacement-take-in-maryland-a-project.html)
 - [What Does a Roof Inspection Include? A Checklist for Reviewing the Report](what-does-a-roof-inspection-include-a-checklist-for-reviewin.html)
+
+- [What to Do If a Tree Branch Hits Your Roof, A Home Damage Checklist](what-to-do-if-a-tree-branch-hits-your-roof-a-home-damage-che.html)
+- [Why Are Shingles Lifting After Wind? A Checklist for Finding the Cause](why-are-shingles-lifting-after-wind-a-checklist-for-finding.html)
